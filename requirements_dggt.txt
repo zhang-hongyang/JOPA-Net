@@ -1,0 +1,23 @@
+numpy==1.26.4
+opencv_python==4.10.0.84
+opencv_python_headless==4.10.0.84
+albumentations==0.5.1 --no-binary=imgaug,albumentations
+ray>=1.0.1
+einops==0.3.0
+kornia==0.4.1
+loguru==0.5.3
+yacs>=0.1.8
+tqdm
+autopep8
+pylint
+ipython
+jupyterlab
+matplotlib
+h5py>=3.10.0
+pytorch-lightning==1.9.5
+torchmetrics==0.11.4
+tensorboard
+bytecode
+-e ./Visualizer
+joblib>=1.0.1
+pillow==9.5.0

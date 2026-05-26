@@ -1,0 +1,53 @@
+# ── IDE & OS ────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.DS_Store
+*.swp
+*.swo
+tmp.*
+.env
+
+# ── Python ──────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+*.so
+
+# ── Jupyter ─────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Model weights & checkpoints ─────────────────────────────────────
+*.pth
+*.ckpt
+*.pt
+*.bin
+weights/
+logs/
+external/
+
+# ── Data directories (use symlinks or specify separately) ────────────
+data/
+output/
+outputs/
+dump/
+
+# ── Test visualization outputs (also covered by output/) ─────────────
+test_*/
+
+# ── Visualizer third-party build artifacts ──────────────────────────
+Visualizer/build/
+Visualizer/dist/
+Visualizer/*.egg-info/
+
+# ── Misc ─────────────────────────────────────────────────────────────
+*.log
+*.csv
+
+dump/
